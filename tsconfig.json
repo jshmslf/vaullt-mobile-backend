@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "rootDir": ".",
+    "outDir": "dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "lib": ["ES2020"],
+    "types": ["node"]
+  },
+  "ts-node": {
+    "swc": true,
+    "transpileOnly": true
+  },
+  "include": ["src/**/*", "drizzle.config.ts"]
+}
